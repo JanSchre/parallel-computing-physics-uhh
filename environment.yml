@@ -1,0 +1,17 @@
+name: hpc-uhh
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - numpy
+  - scipy
+  - matplotlib
+  - numba
+  - h5py
+  - jupyterlab
+  - mpi4py
+  - mpich  # MPI implementation for mpi4py
+  # Optional GPU stack (uncomment if available on your system)
+  # - cupy
+  # - cudatoolkit

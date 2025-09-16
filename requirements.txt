@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+numba
+mpi4py
+h5py
+jupyterlab
